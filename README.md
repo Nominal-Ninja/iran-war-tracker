@@ -374,6 +374,17 @@ All seed data is sourced from publicly available OSINT reporting:
 - [ ] AIS/MarineTraffic integration replacing static Hormuz data
 - [ ] Backups + restore for the Railway SQLite volume
 - [ ] Public Grafana dashboard fronting the API
+- [ ] Provenance hooks on ingested events/articles (source URL, fetch timestamp, content hash)
+
+### Project status
+
+Iran War Tracker is maintained as a portfolio and provenance stress-test project.
+No new feature work is planned beyond the Phase 4 provenance hooks above.
+
+Any future provenance work in this repo should align with the shared
+`provenance-core` pattern once that library exists, rather than growing a
+bespoke implementation here. Until then, provenance hooks should stay small,
+local to this repo, and easy to lift into the shared pattern later.
 
 ---
 
